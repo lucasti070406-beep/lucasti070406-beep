@@ -55,15 +55,16 @@ Sou estudante de Ciência da Computação no Centro Universitário Fanor (Wyden)
 ## Estatísticas do GitHub
 
 <div align="center">
-  <img height="165" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=lucasti070406-beep&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="165" alt="Linguagens mais utilizadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucasti070406-beep&layout=compact&theme=github_dark&hide_border=true" />
+  <img width="95%" alt="Visão geral e linguagens principais dos projetos" src="./assets/github-stats.svg" />
 </div>
 
 ## Atividade no GitHub
 
 <div align="center">
-  <img width="95%" alt="Gráfico de atividade" src="https://github-readme-activity-graph.vercel.app/graph?username=lucasti070406-beep&bg_color=0d1117&color=82caff&line=2878b8&point=ffffff&area=true&hide_border=true" />
+  <img width="95%" alt="Últimas atualizações dos projetos" src="./assets/github-activity.svg" />
 </div>
+
+[Veja o gráfico oficial de contribuições no GitHub](https://github.com/lucasti070406-beep#js-contribution-activity)
 
 <div align="center">
   <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:2878B8,100:10243B&height=85&section=footer" />
