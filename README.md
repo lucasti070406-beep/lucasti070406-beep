@@ -81,13 +81,17 @@ Sou estudante de Ciência da Computação no Centro Universitário Fanor (Wyden)
   <img width="95%" alt="9 projetos públicos e 7 linguagens utilizadas, incluindo Java" src="./assets/github-stats-v2.svg" />
 </div>
 
-## Atividade no GitHub
+## Contribuições no GitHub
 
 <div align="center">
-  <img width="95%" alt="Últimas atualizações dos projetos" src="./assets/github-activity.svg" />
+  <a href="https://github.com/lucasti070406-beep#js-contribution-activity">
+    <img width="95%" alt="Calendário de contribuições públicas dos últimos 12 meses" src="https://github-stats-livid-three.vercel.app/activity?user=lucasti070406-beep&amp;theme=dark&amp;palette=forest&amp;style=blocks&amp;motion=0" />
+  </a>
 </div>
 
-[Veja o gráfico oficial de contribuições no GitHub](https://github.com/lucasti070406-beep#js-contribution-activity)
+*Calendário dinâmico baseado nas contribuições públicas do GitHub. Os dados podem sofrer atraso de cache.*
+
+[Veja o gráfico oficial e o histórico de contribuições](https://github.com/lucasti070406-beep#js-contribution-activity)
 
 <div align="center">
   <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:2878B8,100:10243B&height=85&section=footer" />
