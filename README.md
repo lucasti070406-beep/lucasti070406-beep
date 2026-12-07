@@ -27,6 +27,7 @@ Sou estudante de Ciência da Computação no Centro Universitário Fanor (Wyden)
 ![HTML5](https://img.shields.io/badge/HTML5-172B42?style=for-the-badge&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-172B42?style=for-the-badge&logo=css&logoColor=60A5FA)
 ![JavaScript](https://img.shields.io/badge/JavaScript-172B42?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![PHP](https://img.shields.io/badge/PHP-172B42?style=for-the-badge&logo=php&logoColor=8993BE)
 
 **Programação, dados e integração**
 
@@ -74,7 +75,7 @@ Sou estudante de Ciência da Computação no Centro Universitário Fanor (Wyden)
 
 ## Estatísticas do GitHub
 
-*Retrato dos projetos públicos em 07/12/2026. Os painéis são atualizados manualmente.*
+*Retrato dos 9 projetos públicos em 07/12/2026. O painel considera todas as linguagens identificadas pelas extensões dos arquivos, não apenas a principal. Atualização manual.*
 
 <div align="center">
   <img width="95%" alt="Visão geral e linguagens principais dos projetos" src="./assets/github-stats.svg" />
