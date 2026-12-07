@@ -10,10 +10,11 @@
 
 ## Sobre mim
 
-Sou estudante de Ciência da Computação no Centro Universitário Fanor (Wyden), atualmente no 4º semestre. Gosto de aprender na prática, desenvolvendo sites, sistemas e ferramentas de automação. Tenho interesse em inteligência artificial aplicada à programação, engenharia de software e segurança da informação.
+Sou estudante de Ciência da Computação no Centro Universitário Fanor (Wyden), atualmente no 4º semestre. Gosto de aprender na prática, desenvolvendo sites, sistemas e ferramentas de automação. Estou aprofundando meus conhecimentos em Java e desenvolvimento back-end. Também gosto de estudar inteligência artificial aplicada à programação, engenharia de software e segurança da informação.
 
 - Desenvolvimento web e integração com APIs REST.
-- Estudos em Python, SQL e segurança da informação.
+- Estudos em Java, Python, SQL e segurança da informação.
+- Prática com autenticação, sessões e armazenamento seguro de senhas.
 - Desenvolvimento de skills para agentes de IA, automação em Python e testes de software.
 - Interesse em tecnologia aplicada ao mercado financeiro.
 
@@ -29,6 +30,7 @@ Sou estudante de Ciência da Computação no Centro Universitário Fanor (Wyden)
 
 **Programação, dados e integração**
 
+![Java](https://img.shields.io/badge/Java-172B42?style=for-the-badge&logo=openjdk&logoColor=F89820)
 ![Python](https://img.shields.io/badge/Python-172B42?style=for-the-badge&logo=python&logoColor=FFD343)
 ![SQL](https://img.shields.io/badge/SQL-172B42?style=for-the-badge&logo=postgresql&logoColor=60A5FA)
 ![REST API](https://img.shields.io/badge/REST_API-172B42?style=for-the-badge)
@@ -62,7 +64,11 @@ Sou estudante de Ciência da Computação no Centro Universitário Fanor (Wyden)
 </tr>
 <tr>
 <td width="50%" valign="top"><h3>Calculadora</h3><p>Calculadora responsiva em HTML, CSS e JavaScript puro, com suporte ao teclado.</p><a href="https://github.com/lucasti070406-beep/Calculadora"><img alt="Ver Calculadora" src="https://img.shields.io/badge/Ver_projeto-2878B8?style=flat-square&logo=github&logoColor=white"></a></td>
-<td width="50%" valign="top"><h3>Todos os projetos</h3><p>Explore os demais repositórios e acompanhe as atualizações.</p><a href="https://github.com/lucasti070406-beep?tab=repositories"><img alt="Ver repositórios" src="https://img.shields.io/badge/Ver_repositórios-2878B8?style=flat-square&logo=github&logoColor=white"></a></td>
+<td width="50%" valign="top"><h3>Login Java</h3><p>Sistema de cadastro e login em Java puro, com sessões, hash de senhas e testes básicos.</p><a href="https://github.com/lucasti070406-beep/login-system-java"><img alt="Ver Login Java" src="https://img.shields.io/badge/Ver_projeto-2878B8?style=flat-square&logo=github&logoColor=white"></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>Rota econômica</h3><p>Projeto de estudo voltado a rotas e economia.</p><a href="https://github.com/lucasti070406-beep/rota-economica"><img alt="Ver Rota econômica" src="https://img.shields.io/badge/Ver_projeto-2878B8?style=flat-square&logo=github&logoColor=white"></a></td>
+<td width="50%" valign="top"><h3>Todos os projetos</h3><p>Veja os outros repositórios e acompanhe as atualizações.</p><a href="https://github.com/lucasti070406-beep?tab=repositories"><img alt="Ver repositórios" src="https://img.shields.io/badge/Ver_repositórios-2878B8?style=flat-square&logo=github&logoColor=white"></a></td>
 </tr>
 </table>
 
