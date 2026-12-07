@@ -10,11 +10,12 @@
 
 ## Sobre mim
 
-Sou estudante de Ciência da Computação no Centro Universitário Fanor (Wyden), atualmente no 4º semestre. Gosto de aprender na prática e desenvolver sites e sistemas que resolvam problemas reais. Tenho interesse em inteligência artificial, engenharia de software e segurança da informação.
+Sou estudante de Ciência da Computação no Centro Universitário Fanor (Wyden), atualmente no 4º semestre. Gosto de aprender na prática, desenvolvendo sites, sistemas e ferramentas de automação. Tenho interesse em inteligência artificial aplicada à programação, engenharia de software e segurança da informação.
 
 - Desenvolvimento web e integração com APIs REST.
 - Estudos em Python, SQL e segurança da informação.
-- Interesse em aplicações de inteligência artificial e tecnologia no mercado financeiro.
+- Desenvolvimento de skills para agentes de IA, automação em Python e testes de software.
+- Interesse em tecnologia aplicada ao mercado financeiro.
 
 ## Tecnologias e ferramentas
 
@@ -32,6 +33,11 @@ Sou estudante de Ciência da Computação no Centro Universitário Fanor (Wyden)
 ![SQL](https://img.shields.io/badge/SQL-172B42?style=for-the-badge&logo=postgresql&logoColor=60A5FA)
 ![REST API](https://img.shields.io/badge/REST_API-172B42?style=for-the-badge)
 
+**Frameworks e bancos de dados**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-172B42?style=for-the-badge&logo=fastapi&logoColor=2DD4BF)
+![SQLite](https://img.shields.io/badge/SQLite-172B42?style=for-the-badge&logo=sqlite&logoColor=60A5FA)
+
 **Versionamento**
 
 ![Git](https://img.shields.io/badge/Git-172B42?style=for-the-badge&logo=git&logoColor=F05032)
@@ -43,16 +49,26 @@ Sou estudante de Ciência da Computação no Centro Universitário Fanor (Wyden)
 
 <table>
 <tr>
-<td width="50%" valign="top"><h3>🎁 Secretou</h3><p>Aplicação web para sorteios de amigo secreto.</p><a href="https://github.com/lucasti070406-beep/Secretouu"><img alt="Ver projeto" src="https://img.shields.io/badge/Ver_projeto-2878B8?style=flat-square&logo=github&logoColor=white"></a></td>
-<td width="50%" valign="top"><h3>🕸️ TEIA — Spider-Man Archive</h3><p>Projeto dedicado ao universo do Homem-Aranha.</p><a href="https://github.com/lucasti070406-beep/TEIA-Spider-Man-Archive"><img alt="Ver projeto" src="https://img.shields.io/badge/Ver_projeto-2878B8?style=flat-square&logo=github&logoColor=white"></a></td>
+<td width="50%" valign="top"><h3>Developer AI Skills Pack 2.0</h3><p>Pacote para agentes de IA com 23 guias em português, 10 ferramentas Python, instalador e testes automatizados.</p><a href="https://github.com/lucasti070406-beep/developer-ai-skills-pack"><img alt="Ver Developer AI Skills Pack 2.0" src="https://img.shields.io/badge/Ver_projeto-2878B8?style=flat-square&logo=github&logoColor=white"></a></td>
+<td width="50%" valign="top"><h3>Pix NFC</h3><p>Sistema web para pagamentos via QR Code Pix e contatos comerciais por NFC. Python, FastAPI e SQLite.</p><a href="https://github.com/lucasti070406-beep/Pix-NFC"><img alt="Ver Pix NFC" src="https://img.shields.io/badge/Ver_projeto-2878B8?style=flat-square&logo=github&logoColor=white"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><h3>📋 Gerenciador de projetos</h3><p>Sistema web de gerenciamento de projetos e tarefas.</p><a href="https://github.com/lucasti070406-beep/Sistema-web-para-gerenciamento-de-projetos-e-tarefas"><img alt="Ver projeto" src="https://img.shields.io/badge/Ver_projeto-2878B8?style=flat-square&logo=github&logoColor=white"></a></td>
-<td width="50%" valign="top"><h3>🛍️ Site comercial</h3><p>Site para consultores e revendedores.</p><a href="https://github.com/lucasti070406-beep/site-de-consultor-ou-revendedor"><img alt="Ver projeto" src="https://img.shields.io/badge/Ver_projeto-2878B8?style=flat-square&logo=github&logoColor=white"></a></td>
+<td width="50%" valign="top"><h3>Secretou</h3><p>Aplicação web para sorteios de amigo secreto.</p><a href="https://github.com/lucasti070406-beep/Secretouu"><img alt="Ver Secretou" src="https://img.shields.io/badge/Ver_projeto-2878B8?style=flat-square&logo=github&logoColor=white"></a></td>
+<td width="50%" valign="top"><h3>Gerenciador de projetos</h3><p>Sistema web de gerenciamento de projetos e tarefas.</p><a href="https://github.com/lucasti070406-beep/Sistema-web-para-gerenciamento-de-projetos-e-tarefas"><img alt="Ver Gerenciador de projetos" src="https://img.shields.io/badge/Ver_projeto-2878B8?style=flat-square&logo=github&logoColor=white"></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>TEIA — Spider-Man Archive</h3><p>Projeto dedicado ao universo do Homem-Aranha.</p><a href="https://github.com/lucasti070406-beep/TEIA-Spider-Man-Archive"><img alt="Ver TEIA — Spider-Man Archive" src="https://img.shields.io/badge/Ver_projeto-2878B8?style=flat-square&logo=github&logoColor=white"></a></td>
+<td width="50%" valign="top"><h3>Site comercial</h3><p>Site para consultores e revendedores.</p><a href="https://github.com/lucasti070406-beep/site-de-consultor-ou-revendedor"><img alt="Ver Site comercial" src="https://img.shields.io/badge/Ver_projeto-2878B8?style=flat-square&logo=github&logoColor=white"></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>Calculadora</h3><p>Calculadora responsiva em HTML, CSS e JavaScript puro, com suporte ao teclado.</p><a href="https://github.com/lucasti070406-beep/Calculadora"><img alt="Ver Calculadora" src="https://img.shields.io/badge/Ver_projeto-2878B8?style=flat-square&logo=github&logoColor=white"></a></td>
+<td width="50%" valign="top"><h3>Todos os projetos</h3><p>Explore os demais repositórios e acompanhe as atualizações.</p><a href="https://github.com/lucasti070406-beep?tab=repositories"><img alt="Ver repositórios" src="https://img.shields.io/badge/Ver_repositórios-2878B8?style=flat-square&logo=github&logoColor=white"></a></td>
 </tr>
 </table>
 
 ## Estatísticas do GitHub
+
+*Retrato dos projetos públicos em 07/12/2026. Os painéis são atualizados manualmente.*
 
 <div align="center">
   <img width="95%" alt="Visão geral e linguagens principais dos projetos" src="./assets/github-stats.svg" />
