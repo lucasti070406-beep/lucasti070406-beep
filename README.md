@@ -78,7 +78,7 @@ Sou estudante de Ciência da Computação no Centro Universitário Fanor (Wyden)
 *Retrato dos 9 projetos públicos em 07/12/2026. O painel considera todas as linguagens identificadas pelas extensões dos arquivos, não apenas a principal. Atualização manual.*
 
 <div align="center">
-  <img width="95%" alt="Visão geral e linguagens principais dos projetos" src="./assets/github-stats.svg" />
+  <img width="95%" alt="9 projetos públicos e 7 linguagens utilizadas, incluindo Java" src="./assets/github-stats-v2.svg" />
 </div>
 
 ## Atividade no GitHub
