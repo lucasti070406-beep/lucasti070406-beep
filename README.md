@@ -93,10 +93,10 @@ Sou estudante de Ciência da Computação no Centro Universitário Fanor (Wyden)
 
 ## Estatísticas do GitHub
 
-*Retrato de 09/12/2026: 12 repositórios públicos, incluindo este perfil, e 11 projetos. Três projetos Java identificados pelos respectivos READMEs. Atualização manual.*
+*Retrato de 09/12/2026: 12 repositórios públicos, incluindo este perfil, e 11 projetos. O gráfico mantém a contagem por extensão de 07/12 e acrescenta os dois novos projetos Java confirmados. As demais contagens ainda não foram reavaliadas.*
 
 <div align="center">
-  <img width="95%" alt="11 projetos públicos, 3 projetos Java e 2 projetos recentes do bootcamp" src="./assets/github-stats-v2.svg" />
+  <img width="95%" alt="Gráfico de barras: HTML 6, CSS 6, JavaScript 5, Python 4, Java 3, PHP 1, SQL 1; 11 projetos públicos" src="./assets/github-stats-v2.svg" />
 </div>
 
 <div align="center">
